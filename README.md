@@ -4,6 +4,8 @@
 
 本仓库是一套独立的通用流程，运行时只会写入配置中指定的 `project.output_dir`，不会改写既有项目中的旧分析结果。
 
+想先快速把基因组路径填进配置并跑起来，请看 **[快速开始](QUICKSTART.md)**（含 pixi / pip 安装，以及 `inputs.fasta` 等字段该填在哪）。
+
 ## 分析流程图
 
 ![植物全基因组 SSR 标记开发与优化通用流程图](docs/plant_ssr_workflow.png)
@@ -23,7 +25,8 @@
 ## 环境
 
 - Python 3.9+
-- 引物设计与评分需要 `primer3-py`（建议 2.0 及以上）：`python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`
+- 推荐用 pixi（仓库已提供 `pixi.toml`）：`pixi install`，详见 [快速开始](QUICKSTART.md)
+- 也可以用 pip：`python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`（需要 `primer3-py` 2.0 及以上）
 - 可选：`mfeprimer`（大基因组电子 PCR）、Slurm（集群提交）、`blastn`（预留配置项）
 - **不依赖 PyYAML**：配置使用标准库 JSON
 

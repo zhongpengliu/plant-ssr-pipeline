@@ -6,3 +6,6 @@ tests/out_*/
 .venv/
 venv/
 *.log
+
+.pixi/
+pixi.lock
