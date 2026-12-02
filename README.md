@@ -8,6 +8,8 @@
 
 ![植物全基因组 SSR 标记开发与优化通用流程图](docs/plant_ssr_workflow.png)
 
+完整的使用说明（环境安装、输入与输出目录、01–07 各阶段逻辑、选板与排错）见 **[使用流程指南](docs/usage_guide.html)**。该页是单文件、无外部依赖，可在本地用浏览器直接打开；也可在 GitHub 上预览，或将 GitHub Pages 的 Source 设为 `main` 分支的 `/docs` 目录后访问 `https://zhongpengliu.github.io/plant-ssr-pipeline/usage_guide.html`。
+
 ## 功能概览
 
 1. 基因组与注释质控（支持 `.fa` / `.fa.gz`、可选 GFF3/GTF，也可完全不提供注释）
